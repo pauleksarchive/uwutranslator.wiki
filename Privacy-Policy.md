@@ -1,6 +1,3 @@
-
-**uwutranslator Privacy Policy**
-
 *Last updated: April 3, 2020*
 
 # Why do we collect your data?
