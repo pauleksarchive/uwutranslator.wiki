@@ -1,5 +1,5 @@
-
 **uwutranslator Terms of Service**
+
 *This version of uwutranslator Terms of Service will take effect on April 17th*
 *Last modified: April 3, 2020*
 
