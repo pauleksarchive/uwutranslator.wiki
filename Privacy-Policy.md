@@ -1,4 +1,4 @@
-*Last updated: April 3, 2020*
+*Last updated: April 15, 2020*
 
 # Why do we collect your data?
 We collect your data in order to provide bot's functionality and better services.
@@ -19,7 +19,8 @@ We will log the numbers of in how many servers the bot is in and how many users 
 
 # Who can access this data?
 
- - **Ghostwolf**, the developer of **uwutranslator**
+ - **Ghostwolf**, the lead developer of **uwutranslator**
+ - **Vanished**, the developer of **uwutranslator**
 
 # Can I request my data to be deleted?
 You can request your data to be deleted if:
