@@ -1,5 +1,3 @@
-> *This version of uwutranslator Terms of Service will take effect on April 17th*
-
 *Last modified: April 3, 2020*
 
 _This is a short, and hopefully comprehensive version of the ToS, directed to the general public_
